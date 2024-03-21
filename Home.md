@@ -26,4 +26,4 @@ Digite < e ? e depois aperte em <?php, não se esqueça de fechar a tag usando ?
 
 * inserir comando ECHO
 
-Escreva "ECHO" e clique no mesmo, abra "" e digite a sua frase para fazer um texte. Pronto! Agora você tem a sua primeira pagina php
+Escreva "ECHO" e clique no mesmo, abra "" e digite a sua frase para fazer um texte. Depois digite "https://localhost/(nome do seu arquivo)/" Pronto! Agora você tem a sua primeira pagina php
