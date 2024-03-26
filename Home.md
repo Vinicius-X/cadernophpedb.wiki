@@ -22,8 +22,7 @@ Após criar o arquivo básico HTML: 5, não se esqueça de mudar a linguagem do 
 
 * inserir a tag PHP
 
-Digite < e ? e depois aperte em 
-<?php, não se esqueça de fechar a tag usando ?>.
+Digite < e ? e depois aperte em <+?+php, não se esqueça de fechar a tag usando ?+>.
 
 * inserir comando ECHO
 
