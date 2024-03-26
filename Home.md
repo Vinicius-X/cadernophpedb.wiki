@@ -67,7 +67,7 @@ Escreva:  $conn = new mysqli ($servidor, $usuario, $senha, $nomedb);
     if ($conn->connect_error) {
 
     }
-Após isso escreva: echo "Conectando ao banco de dados" . "<br>" e
+Após isso escreva: echo "Conectando ao banco de dados" . "<+br+>" e
 
 * Colocar a pasta no lugar certo
 
