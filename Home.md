@@ -72,3 +72,22 @@ Após isso escreva: echo "Conectando ao banco de dados" . "<+br+>"
 * Colocar a pasta no lugar certo
 
 Coloque a sua pasta no arquivo chamado "htdocs" e depois digite "https://localhost/(nome do seu arquivo)/" Pronto! Agora você torça para dar certo e sair a mensagem "Conectando ao banco de dados".
+
+## Tutorial 3: Como fazer uma consulta de banco de dados mysql
+Neste tutorial vamos ensinar a consultar o banco de dados mysql
+
+* Conectar ao banco de dados
+
+Junte ao que foi feito no tutorial 2
+
+* Pegar o templete no link abaixo
+
+aqui: https://www.w3schools.com/php/php_mysql_select.asp
+
+* Mudar para as informações corretas
+
+digitar os tópicos inseridos na agenda php
+
+* Commitar tudo e ver se funcionou
+
+faça o memso processo de entrar no site do xampp e colcoar o nome do arquivo, depois atualize e ve se deu certo 
