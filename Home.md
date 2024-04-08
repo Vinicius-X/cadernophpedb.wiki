@@ -91,3 +91,37 @@ digitar os tópicos inseridos na agenda php
 * Commitar tudo e ver se funcionou
 
 faça o memso processo de entrar no site do xampp e colcoar o nome do arquivo, depois atualize e ve se deu certo 
+
+## Tutorial 4: Revisão MySQL
+Neste tutorial vamos fazer uma revisão sobre o mysql
+
+* Botar para rodar os programas
+
+Como visto no tutorial 1, clique em xampp-control e coloque o "Apache" e o "MySQL" para rodar 
+
+* Entrar no site do xampp
+
+entre no site do xampp e escreva na barra de pesquisa e digite `http://localhost/` e clique na opção "phpMyAdmin"
+
+* Crie o seu banco de dados
+
+aperte em "Sql" e abaixo digite "CREATE DATABASE" e o nome do seu banco de dados ex: "Escola2" e o ;
+
+* Crie a tabela e defina as suas colunas
+
+crie a tabela e escolha o numero de colunas e de um nome para cada uma delas ex: id, nome e telefone
+
+* Preencha as colunas com as informações e define a tag (id) como Primary:
+`CREATE TABLE agenda (id AUTO_INCREMENT PRIMARY KEY, nome VARCHAR(50), telefone VARCHAR(20));`
+
+
+`INSERT INTO agenda (nome, telefone)`
+`VALUES ('Fulano', '123456789'),`
+`('Sicrano', 234567891),`
+`('Beltrano de Tal', '345678912');`
+
+* Clique em executar e verifique se deu certo
+
+para verificar digite:
+
+`SELECT * FROM `agenda` WHERE 1`
